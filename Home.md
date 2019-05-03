@@ -1,2 +1,3 @@
-# Welcome to the Automatic-street-light-by-object-detection wiki!
+# Welcome to the Automatic-street-lighting-by-object-detection 
+In earlier days the street light control system is manually that means the person is controls ON/OFF the street lights at mains or at control panel every time(every day).If that person unfortunately forget to turn off the switch the street light is ON even at day time in this situation more energy is wasted unwontedly. To decrease the power consumed by street lighting we are use different systems to control the street lighting. These lighting systems are used to control and decrease energy consumption. This article illustrates the street light glows on detecting object movement.The main advantage of implementing this project is to save the energy by using 50% of power in normal condition that is no object movement in street so there is less power is utilized.    
 
